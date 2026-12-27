@@ -1,0 +1,14 @@
+{
+  "name": "essentia-profissional-desktop",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": { "dist": "electron-builder --win nsis --publish never" },
+  "build": {
+    "appId": "com.essentia.profissional.desktop",
+    "productName": "Essentia Profissional",
+    "directories": { "output": "dist" },
+    "win": { "target": "nsis", "artifactName": "EssentiaProfissional-Setup-${version}.${ext}" },
+    "nsis": { "oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true }
+  },
+  "devDependencies": { "electron": "^31.7.7", "electron-builder": "^24.13.3" }
+}

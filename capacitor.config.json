@@ -1,0 +1,6 @@
+{
+  "appId": "com.essentia.profissional",
+  "appName": "Essentia Profissional",
+  "webDir": "www",
+  "server": { "url": "https://psi.essentiabusiness.com/painel", "cleartext": false, "androidScheme": "https" }
+}
